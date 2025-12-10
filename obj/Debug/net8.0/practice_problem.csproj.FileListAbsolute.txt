@@ -1,0 +1,14 @@
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/bin/Debug/net8.0/practice_problem
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/bin/Debug/net8.0/practice_problem.deps.json
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/bin/Debug/net8.0/practice_problem.runtimeconfig.json
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/bin/Debug/net8.0/practice_problem.dll
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/bin/Debug/net8.0/practice_problem.pdb
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/practice_problem.GeneratedMSBuildEditorConfig.editorconfig
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/practice_problem.AssemblyInfoInputs.cache
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/practice_problem.AssemblyInfo.cs
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/practice_problem.csproj.CoreCompileInputs.cache
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/practice_problem.dll
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/refint/practice_problem.dll
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/practice_problem.pdb
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/practice_problem.genruntimeconfig.cache
+/home/wvzms/Codings/Coding_Lessons/CSharp_dotnet/practice_problem/obj/Debug/net8.0/ref/practice_problem.dll
